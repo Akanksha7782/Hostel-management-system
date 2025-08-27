@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c36bd5;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+#meal-planner {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+
+.meal-day {
+    background: #9b2323;
+    padding: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.meal-type {
+    font-weight: bold;
+    margin: 10px 0;
+}
